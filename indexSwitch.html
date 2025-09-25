@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo Switch</title>
+</head>
+<body>
+
+    <h1>Verificando o dia da semana com `switch`</h1>
+    <p>O número do dia é 3.</p>
+    <p id="mensagem"></p>
+
+    <script>
+        // Define a variável para o dia da semana (1 = Domingo, 2 = Segunda, etc.)
+        let dia = 25;
+        let mensagem;
+
+        // A estrutura `switch` verifica o valor da variável 'dia'
+        switch (dia) {
+            case 1:
+                mensagem = "Hoje é domingo!";
+                break;
+            case 2:
+                mensagem = "Hoje é segunda-feira.";
+                break;
+            case 3:
+                mensagem = "Hoje é terça-feira.";
+                break;
+            case 4:
+                mensagem = "Hoje é quarta-feira.";
+                break;
+            case 5:
+                mensagem = "Hoje é quinta-feira.";
+                break;
+            case 6:
+                mensagem = "Hoje é sexta-feira.";
+                break;
+            case 7:
+                mensagem = "Hoje é sábado!";
+                break;
+            default:
+                mensagem = "Esse não é um dia da semana válido.";
+        }
+
+        // Exibe a mensagem correspondente
+        document.getElementById("mensagem").innerHTML = mensagem;
+    </script>
+
+</body>
+</html>

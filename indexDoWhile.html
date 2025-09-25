@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo Laço do...while</title>
+</head>
+<body>
+
+    <h1>Contando de 1 a 5 com o laço `do...while`</h1>
+    <p>O resultado será exibido abaixo:</p>
+    <div id="resultado"></div>
+
+    <script>
+        let i = 1;
+        let texto = "";
+
+        // O bloco `do` é executado pelo menos uma vez
+        do {
+            // Este código sempre roda na primeira vez
+            texto += "O número é " + i + "<br>";
+            i++; // Incrementa o valor de i
+        } while (i <= 5); // A condição é verificada aqui, após a execução do bloco
+
+        // Exibe o resultado final no HTML
+        document.getElementById("resultado").innerHTML = texto;
+    </script>
+
+</body>
+</html>

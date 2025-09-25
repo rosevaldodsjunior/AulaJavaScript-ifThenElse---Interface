@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo If...Else</title>
+</head>
+<body>
+
+    <h1>Verificando um número com `if...else`</h1>
+    <p>O número é 7.</p>
+    <p id="mensagem"></p>
+
+    <script>
+        // Define a variável
+        let numero = 15;
+
+        // A estrutura `if...else` verifica a condição
+        if (numero > 10) {
+            // Se a condição for verdadeira, este bloco é executado
+            document.getElementById("mensagem").innerHTML = "O número é maior que 10.";
+        } else {
+            // Se a condição for falsa, este bloco é executado
+            document.getElementById("mensagem").innerHTML = "O número menor que 10.";
+        }
+    </script>
+
+</body>
+</html>

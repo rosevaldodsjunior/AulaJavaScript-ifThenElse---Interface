@@ -1,0 +1,13 @@
+header{
+    background-color: rgb(4, 234, 4);
+}
+main{
+    color: whitesmoke;
+    background-color: black;
+
+}
+footer{
+    color: whitesmoke;
+    background-color: rgb(1, 63, 1);
+    text-align: center;
+}
